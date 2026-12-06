@@ -1,0 +1,6 @@
+lane,road_km,rail_km,tonnes_month,max_days,road_cost_inr,road_co2_t,road_days,rail_cost_inr,rail_co2_t,rail_days,recommended,chosen_cost_inr,chosen_co2_t
+Panipat (home textiles),2250,2400,18,10,1458000.0,38.9,5.0,965520.0,14.0,9.0,Rail (intermodal),965520.0,14.0
+Jodhpur (wood furniture),1950,2150,25,12,1755000.0,46.8,5.0,1221000.0,17.6,9.0,Rail (intermodal),1221000.0,17.6
+Saharanpur (wood carving),2300,2450,10,12,828000.0,22.1,6.0,546000.0,7.9,9.0,Rail (intermodal),546000.0,7.9
+Tiruppur (knitwear/towels),290,320,22,2,229680.0,6.1,1.0,301488.0,3.4,3.0,Road,229680.0,6.1
+Karur (home linen),300,330,15,3,162000.0,4.3,1.0,208440.0,2.3,3.0,Road,162000.0,4.3

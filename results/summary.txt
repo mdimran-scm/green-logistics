@@ -1,0 +1,2 @@
+Total CO2e all-road: 118.2 t/yr -> recommended mix: 49.9 t/yr (58% lower)
+Total cost all-road: INR 4,432,680 -> INR 3,124,200 (30% lower)
